@@ -1,4 +1,4 @@
-﻿import 'dart:convert';
+import 'dart:convert';
 import 'dart:async' show Timer;
 import 'dart:io' show Directory, File, Platform, ZLibCodec;
 import 'dart:math' show Random;
@@ -6237,7 +6237,7 @@ Future<void> kategoriRaporuAl(BuildContext c, String kategori) async {
 }
 
 // 4) OPET ANTALYA DIZEL FIYATI
-const int opetAntalyaDistrict = 934015;
+const int opetAntalyaDistrict = 798; // Antalya / Döşemealtı
 final Map<String, double?> _opetCache = {};
 
 Future<double?> opetDizelFiyat(String isoTarih) async {
